@@ -2,7 +2,7 @@
 
 ## PERSONAL PROFILE
 
-I'm an ICT professional with experience in 1st and 2nd line support, looking to transition into Software/Application Development. I'm dedicated to improving user experiences through effective requirement assessment and innovative solutions.
+Recently relocated from England to The Netherlands, I am a skilled ICT professional with extensive experience in 1st and 2nd line support, application support, and technical documentation. Dedicated to enhancing user experiences, I specialize in assessing requirements, identifying challenges, and delivering innovative solutions that drive efficiency and satisfaction.
 
 ## KEY SKILLS
 
@@ -25,6 +25,22 @@ Since my contract expired at the Gloucestershire Constabulary, the typical 40 wo
 
 
 ## EMPLOYMENT HISTORY
+
+**July 2025 – Present		Lloyds Bank GmbH		ICT Support Admin**
+
+Reporting to the Head of ICT at Lloyds Bank’s Amsterdam office, providing support to all colleagues on-site and remotely. Specialising in the JML process and Jira administration. Participating in a concurrent laptop and monitor upgrade.
+
+Key responsibilities
+
++	To act as contact point for users and to provide support
++	Working closely with HR as JML administrator and being the first point of contact for joiners on their first day
++	Jira admin involved in user management, automation configuration and process documentation
++	To perform hardware replacements whilst maintaining the asset register
++	Creating reports in the asset register to ensure assets are recorded accurately
+
+**July 2024 – July 2025		PostNL		Postbezorger**
+
+Delivering post in Groningen in a timely manner.
 
 **September 2021 – April 2022		Gloucestershire Constabulary 		Applications Analyst**
 
