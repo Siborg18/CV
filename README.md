@@ -26,7 +26,7 @@ Since my contract expired at the Gloucestershire Constabulary, the typical 40 wo
 
 ## EMPLOYMENT HISTORY
 
-**July 2025 – Present		Lloyds Bank GmbH		ICT Support Admin**
+**July 2025 – June 2026		Lloyds Bank GmbH		ICT Support Admin**
 
 Reporting to the Head of ICT at Lloyds Bank’s Amsterdam office, providing support to all colleagues on-site and remotely. Specialising in the JML process and Jira administration. Participating in a concurrent laptop and monitor upgrade.
 
